@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #a1{
+            display: flex;
+            height: 100vh;
+            background-color: rgb(255, 255, 233);
+        }
+        #a2{
+            margin: auto;
+            width:50%;
+            height:30%;
+            display: flex;
+            border-width:4px;
+            justify-content: center;
+            align-items: center;
+            font-size: 2em;
+            text-align: center;
+            animation: animi1 10s ease 0s infinite;
+            color:black;
+            
+
+        }
+        @keyframes animi1{
+            0%{background-color: lightblue;border-top:4px inset gold;}
+            20%{background-color: rgb(243, 175, 175);border-right:4px inset gold;}
+            40%{background-color: lightcyan;border-bottom:4px inset gold;}
+            60%{background-color: lightgoldenrodyellow;border-left:4px inset gold;}
+            80%{background-color: lightgreen;border-top:4px inset gold;}
+            100%{background-color: lightskyblue;border-right:4px inset gold;}
+        }
+        #a2:hover{
+            border-radius: 50%;
+            transition: all 1.5s ease 0s;
+            box-shadow: 0px 0px 8px 6px silver;
+            cursor: pointer;
+            color:green;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        #a3{
+            color:black;
+            text-decoration: none;
+        }
+        #a3:hover{
+            color:green;
+        }
+        #a3:required{
+            color:brown;
+        }
+        ::selection{
+            background-color: greenyellow;
+            color:red;
+        }
+    </style>
+</head>
+<body>
+    <div id="a1">
+            <div id="a2"><a id="a3" target="_blank" href="https://www.bing.com/aclk?ld=e8dwduk6oxzO5RJMYi0dEXZzVUCUxKcH7sxuBgYG9dJtRGG9hXkgc53D3b0YKhOygxhUdsqNnwCKUp1fzJz43kxZ88__QdIyaMFaeq0-1r53R_yPLCafSRuFBRebzXrP-ey8hQGlKTtB2v1QVk3PEbxSktPJ1fqIaPfDJUBWpZ61T5CrFPoETb1_y-5tNDJVXeTP3VAeD1H6kBspXbLq-_bd3Xq-k&u=aHR0cHMlM2ElMmYlMmZ3d3cuYW1hem9uLmluJTJmJTNmdGFnJTNkbXNuZGVza3N0ZGluLTIxJTI2cmVmJTNkcGRfc2xfNDlodXFta252MV9lJTI2YWRncnBpZCUzZDEzMTgzMTY4NDExMDMwMjklMjZodmFkaWQlM2Q4MjM5NTAzMTg3MTgzNyUyNmh2bmV0dyUzZG8lMjZodnFtdCUzZGUlMjZodmJtdCUzZGJlJTI2aHZkZXYlM2RjJTI2aHZsb2NpbnQlM2Q5MCUyNmh2bG9jcGh5JTNkMTU4NTE2JTI2aHZ0YXJnaWQlM2Rrd2QtODIzOTU5NTE4NDAyNjElM2Fsb2MtOTAlMjZoeWRhZGNyJTNkMTg2OTRfMjM4OTI0MyUyNm1jaWQlM2RjZDRhN2VkODc3YzMzNGEyYWI0NTAxODNmM2U5MzU4OA&rlid=eae8fcbe025e15445a1195b0edb1fc68"></a></div>
+    </div>
+    <script>
+        // ask for passward until the password is true
+        let username;
+        let password;
+        do{
+            username=prompt('enter  user name')
+            password=prompt('enter user password')
+        }
+        while(username!=='ganesh' && password!=='ganesh@123')
+        document.getElementById('a3').innerText='Permission Granted To  Amazon.......✅🫵'
+
+    </script>
+</body>
+</html>
